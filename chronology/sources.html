@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Earthquake catalogues · Atlas of When</title>
+    <style>
+      body {
+        max-width: 690px;
+        margin: 4rem auto;
+        padding: 0 1.2rem 4rem;
+        background: #f6f1e5;
+        color: #2a251d;
+        font:
+          1.14rem/1.55 Georgia,
+          serif;
+      }
+      h1,
+      h2 {
+        line-height: 1.12;
+      }
+      h1 {
+        font-size: clamp(2.4rem, 9vw, 4rem);
+        letter-spacing: -0.04em;
+        border-bottom: 4px double;
+        padding-bottom: 0.35em;
+      }
+      h2 {
+        margin-top: 1.6em;
+      }
+      a {
+        color: #913517;
+        text-underline-offset: 3px;
+      }
+      p,
+      li,
+      h1 {
+        overflow-wrap: anywhere;
+      }
+      li {
+        margin: 0.5em 0;
+      }
+      ul {
+        padding-left: 1.1em;
+      }
+      h2:target {
+        text-decoration: underline;
+        text-decoration-color: #bc9760;
+      }
+    </style>
+  </head>
+  <body><a href="/issues/credits.html#guides">← All collections</a><h1>Earthquake catalogues</h1>
+<p>4,518 entries are adapted from Rovida A. and Antonucci A. (2021), <a rel="noreferrer" href="https://doi.org/10.13127/epica.1.1">EPICA 1.1, European PreInstrumental Earthquake CAtalogue</a>, Istituto Nazionale di Geofisica e Vulcanologia, under <a rel="noreferrer" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The <a rel="noreferrer" href="https://emidius.eu/epica/">workbook and field definitions</a> supply the historical year, month, day, coordinates, magnitude, uncertainty and counts of observations. The atlas selects and reformats fields, links each record to the <a rel="noreferrer" href="https://www.emidius.eu/AHEAD/services/events.php">AHEAD event service</a>, and matches coordinates to historical map polygons. The event identifier can encode an older date. The atlas uses the workbook’s explicit date columns. It retains the source calendar label because there is no uniform calendar conversion documented for all underlying accounts.</p>
+<p>158,100 entries come from the <a rel="noreferrer" href="https://earthquake.usgs.gov/data/comcat/">USGS ANSS Comprehensive Earthquake Catalog</a> via the <a rel="noreferrer" href="https://earthquake.usgs.gov/fdsnws/event/1/">USGS FDSN Event Service</a>. The journal uses the <a rel="noreferrer" href="https://earthquake.usgs.gov/data/comcat/data-eventterms.php">origin date in UTC</a> for modern observations. Local calendar dates can differ. Event links open the individual USGS pages. Some original place strings contain lost characters. For these the journal uses the reported coordinates and any assigned atlas territory, without guessing the missing spelling.</p>
+<p>Data retrieved December 12, 2026. Both catalogues can change. Entries before 1904 are marked reconstructed, a conservative presentation rule for historical dating. The first centuries cover Europe. No dates were inferred from a month or year alone.</p>
+<p>The build excludes absent or impossible dates, preliminary EPICA epicentres, missing magnitudes, unreviewed USGS events and exact-midnight placeholders before 1970. It takes all eligible early catalogue magnitudes, then USGS magnitude 4.5 or greater starting in 1900. From 1970 it keeps magnitude 5 or greater worldwide and smaller qualifying observations on mapped land or within 35 km of a town in the atlas’s <a rel="noreferrer" href="https://www.geonames.org/">GeoNames</a> locator. Coastal events retain their source coordinates. Unmatched points receive no territory.</p>
+<p>To reduce duplication, existing earthquake and tsunami stories take priority. The build omits candidates within 150 km of an existing event on the same or adjacent day. Before 1904 the radius is 220 km and comparison also checks a possible Julian–Gregorian date offset. For stories without coordinates it uses same-day place-word matches or conservatively omits the historical day. It also suppresses events within 25 km in one catalogue minute, or on the same historical date when times are omitted. These broad filters can omit distinct nearby shocks. Duplicate and exclusion counts appear in the manifest.</p></body>
+</html>

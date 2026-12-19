@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>The World Daily · Sources and methods · Atlas of When</title>
+    <title>Sources and methods · Atlas of When</title>
     <style>
       body {
         max-width: 690px;
@@ -32,14 +32,31 @@
         color: #913517;
         text-underline-offset: 3px;
       }
-      p {
+      p,
+      li,
+      h1 {
         overflow-wrap: anywhere;
+      }
+      li {
+        margin: 0.5em 0;
+      }
+      ul {
+        padding-left: 1.1em;
+      }
+      h2:target {
+        text-decoration: underline;
+        text-decoration-color: #bc9760;
       }
     </style>
   </head>
   <body>
-    <a href="/?desk=paper">← Atlas of When</a>
-    <h1>The World Daily</h1>
+    <a href="/">← Atlas of When</a>
+    <h1>Sources and methods</h1>
+    <nav>
+      <a href="#day">The World Daily</a> · <a href="#evidence">Reading a snapshot</a> ·
+      <a href="#guides">Collection credits</a>
+    </nav>
+    <h2 id="day">The World Daily</h2>
     <p>
       Each edition is compiled for the day you pick. We use the Gregorian calendar extended backward,
       with 1 BCE followed by 1 CE. Historical calendars, local time and uncertain readings can shift a
@@ -51,6 +68,49 @@
       in progress spans the selected day. Objects and period accounts have date ranges that include the
       selected year. They provide background. A museum photograph shows the object as preserved. Map pins
       can indicate an associated place or the center of a country mentioned in a report.
+    </p>
+    <h2 id="evidence">Reading a snapshot</h2>
+    <p>
+      The front page gives priority to accounts with an explicit date. Where the day is sparsely
+      documented, look at the label above each story. An inscription might record a lunar date we can
+      convert. A workshop, trade route or food crop might be known only from a period of several
+      centuries. The World tour picks one account from each of seven regions whose period includes the
+      chosen year. It does not assign a day to a find or imply continuous occupation.
+    </p>
+    <p>
+      The Yearbook calendar marks days with material in the local index, including astronomical
+      calculations. An empty cell means the index lacks a dated record. The annual list keeps year-only
+      accounts separate from passages that mention the year. Open a date to check the original wording
+      and time scale.
+      <a href="/day-intervals/sources.html">How date ranges work</a>.
+    </p>
+    <p>
+      Random day draws from every date in the chosen range by default. The optional filters count reports
+      from the event library (excluding calculated eclipses) and selected chronology, EventKG,
+      manuscript, correspondence, colonial and agreement records. The count measures indexed entries.
+      Several reports may concern one event.
+    </p>
+    <p>
+      <a href="/people/sources.html">Pantheon</a> supplies a selection of contemporaries spanning
+      different occupations. The locations are birthplaces. Ages may be approximate and an open biography
+      can lag a recent death. The <a href="/reigns/sources.html">ruler lists</a> and
+      <a href="/civic-life/sources.html">government indicators</a> use their own periods and country
+      definitions. <a href="/society/sources.html">Seshat Polaris</a> supplies comparisons of societies.
+      A regional inference does not establish how a particular family lived.
+    </p>
+    <p>
+      Population before 1950 is estimated from the
+      <a href="/settlement/sources.html">HYDE benchmarks</a>, using straight-line interpolation between
+      available years. From 1950 we use
+      <a href="https://ourworldindata.org/grapher/population-with-un-projections"
+        >United Nations, World Population Prospects 2024, processed by Our World in Data</a
+      >, with projections from 2024. City estimates show an observation year and can use an earlier
+      benchmark. The <a href="/urban/sources.html">urban datasets</a> differ in city limits and coverage.
+      Climate observations credit
+      <a href="https://doi.org/10.7289/V5D21VHZ">Menne et al., NOAA GHCN-Daily v3.35</a>. The Almanac
+      uses projected calendar rules and
+      <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a>. The noon layer uses one
+      instant worldwide.
     </p>
     <h2>Reports and newspapers</h2>
     <p>
@@ -131,6 +191,27 @@
       >, version 4, DataverseNL, CC BY 4.0. We normalize selected TANAP entries and add date matches,
       headings, locations and references to the Nationaal Archief.
     </p>
+    <h2>Work, food and material evidence</h2>
+    <p>
+      <a href="/objects/sources.html">Penn Museum Collections Data</a>, University of Pennsylvania Museum
+      of Archaeology and Anthropology, supplies dated object records under CC BY 4.0. Places credit
+      <a href="/gazetteer/sources.html">Pleiades contributors</a> (CC BY 3.0 US). See the original
+      entries for full descriptions and author lists. Further records draw on the
+      <a href="/antiquity/sources.html">Cuneiform Digital Library Initiative</a>,
+      <a href="/earlylife/sources.html">Oracc translations</a>,
+      <a href="/african-finds/sources.html">Lander and Russell</a>,
+      <a href="/plant-work/sources.html">archaeobotanical studies</a> and
+      <a href="/foodways/sources.html">stable isotopes</a>.
+    </p>
+    <p>
+      <a href="/market/sources.html">Prices and wages</a> adapt International Institute of Social History
+      collections, including the Allen–Unger series, under CC BY-SA 4.0. We retain source units, row
+      references and coverage dates. <a href="/stalls/sources.html">World Food Programme surveys</a> via
+      HDX (CC BY 3.0 IGO) describe observations within a month.
+      <a href="/household-series/sources.html">FAO food balances</a>
+      via Our World in Data (CC BY 4.0) give annual food available per person. Reporting areas can differ
+      from boundaries on the globe.
+    </p>
     <h2>Art and geography</h2>
     <p>
       Period objects, descriptions and images come from the
@@ -139,6 +220,62 @@
       >, CC0. Dates can be approximate. Geographic context includes Cliopatria by the Seshat Global
       History Databank, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. See Sources
       in the atlas for map methods, photographs and other collections.
+    </p>
+    <p>
+      Photographs match the catalogue date. Open the image credit for its author, original record and
+      reuse terms. Sources include <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, the
+      <a href="https://albert-kahn.hauts-de-seine.fr/">Musée départemental Albert-Kahn</a>,
+      <a href="https://www.swisstopo.admin.ch/en/free-geodata-ogd">swisstopo</a> and the Finnish Defence
+      Forces photograph collection via <a href="https://www.sotasampo.fi/en/">WarSampo</a>. Catalogues
+      can contain errors. The atlas may request resized previews when you open a photograph.
+      <a href="/spheres/sources.html">Panoramas</a> have separate credits. AI reconstructions in Street
+      View are illustrations.
+    </p>
+    <h2 id="guides">Collection credits</h2>
+    <p>
+      Follow a collection for its editors, calendar conversions and terms of reuse. The notes refer to
+      the full collections. This edition indexes selected records with a usable date, location or period.
+      We shorten, translate, group and label material. A linked document, photograph or scan can carry
+      additional rights.
+    </p>
+    <ul>
+      <li><a href="/earlyanchors/sources.html">Dating Zhou bronzes</a></li>
+<li><a href="/ancientreading/sources.html">Contracts from Uruk</a></li>
+<li><a href="/earlytexts/sources.html">Babylonian transactions</a></li>
+<li><a href="/sky-tablets/sources.html">Babylonian sky diaries</a></li>
+<li><a href="/assyria/sources.html">Assyrian tablets</a></li>
+<li><a href="/inscriptions/sources.html">Maya, Indian and Southeast Asian inscriptions</a></li>
+<li><a href="/consuls/sources.html">Inscriptions dated by Roman consuls</a></li>
+<li><a href="/papyrus-voices/sources.html">Papyrus translations</a></li>
+<li><a href="/zuo/sources.html">Zuo’s Commentary</a></li>
+<li><a href="/letters/sources.html">Central Asian documents and Song annals</a></li>
+<li><a href="/songcourt/sources.html">Song court records</a></li>
+<li><a href="/kingdoms/sources.html">Three Kingdoms annals</a></li>
+<li><a href="/liao/sources.html">Liao court history</a></li>
+<li><a href="/yuan/sources.html">Yuan court annals</a></li>
+<li><a href="/nihongi/sources.html">Nihon shoki</a></li>
+<li><a href="/courtjapan/sources.html">Japanese court chronicles</a></li>
+<li><a href="/annalist/sources.html">Hirosaki domain diaries</a></li>
+<li><a href="/charters/sources.html">Tuscan charters</a></li>
+<li><a href="/royal/sources.html">Regesta Imperii</a></li>
+<li><a href="/manuscripts/sources.html">Dated manuscripts and shipping registers</a></li>
+<li><a href="/machyn/sources.html">Henry Machyn’s diary</a></li>
+<li><a href="/earlymail/sources.html">Early Modern Letters Online</a></li>
+<li><a href="/letter-days/sources.html">Correspondence and contributing editions</a></li>
+<li><a href="/agreements/sources.html">International agreements</a></li>
+<li><a href="/chronology/sources.html">Earthquake catalogues</a></li>
+<li><a href="/chronologies/sources.html">Local and regional timelines</a></li>
+<li><a href="/market/sources.html">Historical prices and wages</a></li>
+<li><a href="/stalls/sources.html">World Food Programme monthly surveys</a></li>
+<li><a href="/foodways/sources.html">Diet and isotopes</a></li>
+
+    </ul>
+    <p>
+      <a href="/archive/sources.html">Event library</a> ·
+      <a href="/daily/sources.html">Daily records</a> ·
+      <a href="/frus/sources.html">Diplomatic papers</a> ·
+      <a href="/life/sources.html">Everyday life</a> · <a href="/maps/README.md">Map methods</a> ·
+      <a href="/licenses/bundle.md">Software licenses</a>
     </p>
   </body>
 </html>
