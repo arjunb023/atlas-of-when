@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Atlas of When</title>
+    <script>
+      ;(function (l) {
+        var day = /^\/day\/(.+?)\/*$/.exec(l.pathname)
+        var real = /(^|[?&])real=1(&|$)/.test(l.search) ? '?real=1' : ''
+        l.replace(day ? '/#/day/' + day[1] + real : real ? '/#/' + real : '/')
+      })(location)
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/" /></noscript>
+  </head>
+  <body>
+    <p><a href="/">Atlas of When</a></p>
+  </body>
+</html>
